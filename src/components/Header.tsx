@@ -5,8 +5,9 @@ import { usePathname } from 'next/navigation';
 
 const NAV_ITEMS = [
   { href: '/', label: '홈' },
-  { href: '/annual-leave/', label: '연차수당 계산기' },
-  { href: '/tax-dependent/', label: '연말정산 부양가족' },
+  { href: '/salary-2027/', label: '2027 월급 실수령액' },
+  { href: '/annual-leave/', label: '연차수당' },
+  { href: '/tax-dependent/', label: '부양가족 체크' },
   { href: '/youth-2027/', label: '2027 청년 지원금' },
 ];
 
@@ -45,7 +46,7 @@ export default function Header() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          네이버 블로그 →
+          블로그 →
         </a>
       </div>
     </header>
