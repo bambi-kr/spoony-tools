@@ -7,7 +7,8 @@ import { copyToClipboard, formatKRW, parseDigits } from '@/lib/format';
 type YouthStatus = 'worker' | 'sme_prefer' | 'local_sme' | 'jobseeker';
 
 export default function Youth2027Calculator() {
-  const [age, setAge] = useState(27);
+  const [ageInput, setAgeInput] = useState('27');
+  const age = Number(ageInput) || 0;
   const [military, setMilitary] = useState(0);
   const [status, setStatus] = useState<YouthStatus>('worker');
   const [monthlyIncome, setMonthlyIncome] = useState(2500000);
@@ -96,7 +97,7 @@ export default function Youth2027Calculator() {
   };
 
   const handleReset = () => {
-    setAge(27); setMilitary(0); setStatus('worker'); setMonthlyIncome(2500000);
+    setAgeInput('27'); setMilitary(0); setStatus('worker'); setMonthlyIncome(2500000);
     setRegion('metro'); setPaysRent(true); setRentAmount(500000); setRentMonths(24);
     setSavingMonthly(500000); setFinTax(false);
     showToast('초기화했습니다.');
@@ -118,7 +119,7 @@ export default function Youth2027Calculator() {
             <div className="field">
               <div className="field-label-row"><label htmlFor="yt-age">만 나이</label></div>
               <div className="input-group">
-                <input id="yt-age" type="number" min={15} max={45} value={age} onChange={(e) => setAge(Number(e.target.value) || 27)} />
+                <input id="yt-age" type="number" min={0} max={99} value={ageInput} onChange={(e) => setAgeInput(e.target.value)} />
                 <span className="input-unit">세</span>
               </div>
             </div>
