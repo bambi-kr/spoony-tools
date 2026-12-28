@@ -2,10 +2,18 @@ import type { MetadataRoute } from 'next';
 
 export const dynamic = 'force-static';
 
-const BASE_URL = 'https://spoony-tools.pages.dev';
+const BASE_URL = 'https://spoony-tools.econ-note.workers.dev';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = ['', '/annual-leave/', '/tax-dependent/', '/youth-2027/', '/about/', '/privacy/'];
+  const routes = [
+    '',
+    '/salary-2027/',
+    '/annual-leave/',
+    '/tax-dependent/',
+    '/youth-2027/',
+    '/about/',
+    '/privacy/',
+  ];
   return routes.map((route) => ({
     url: `${BASE_URL}${route}`,
     lastModified: new Date('2026-12-28'),
