@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ko">
-      <head>
+      <head><meta name="google-site-verification" content="F-zGSMPZBQWRw9eS7zN7ExWu1tq6v-zxvC8R4uOkf6M" /> <meta name="naver-site-verification" content="b6744e1c6c634970ff416c9f65a862e3ac425cf7" />
         <link
           rel="stylesheet"
           as="style"
@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="page-wrap">
           {children}
           <Footer />
-        </main>
+        </main> <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "dbc12dd8a8c54a638a3587067a7f9a28"}'></script>
       </body>
     </html>
   );
