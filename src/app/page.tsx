@@ -53,6 +53,16 @@ const TOOLS = [
     example: '예시: 월세 최대 480만 + 적금 기여금 108~450만',
     href: '/youth-2027/',
   },
+  {
+    index: '05',
+    category: 'salary' as const,
+    tag: '근로기준법 · 2026',
+    tagTone: 'accent',
+    title: '퇴직금 계산기',
+    desc: '입사일과 마지막 근무일, 최근 3개월 급여와 상여금으로 세전 퇴직금과 퇴직소득세 차감 세후 실수령액, 평균임금·통상임금 차이를 계산합니다.',
+    example: '예시: 월 300만 원 · 3년 → 세전 881만 / 세후 871만 원',
+    href: '/severance/',
+  },
 ];
 
 export default function HomePage() {
