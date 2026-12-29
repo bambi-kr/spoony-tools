@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/annual-leave/',
     '/severance/',
     '/tax-dependent/',
+    '/pension-tax/',
     '/youth-2027/',
     '/about/',
     '/privacy/',
