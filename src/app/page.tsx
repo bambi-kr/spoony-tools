@@ -73,6 +73,16 @@ const TOOLS = [
     example: '예시: 연 900만 원 납입 → 최대 148만 5천 원 환급',
     href: '/pension-tax/',
   },
+  {
+    index: '07',
+    category: 'salary' as const,
+    tag: '근로기준법 · 2026~2027',
+    tagTone: 'accent',
+    title: '주휴수당 계산기',
+    desc: '2026년(10,320원)·2027년(10,700원) 최저임금과 주당 근로시간(15시간 이상 자동 판정), 일 평균 근로시간, 시급으로 주휴수당·예상 주급·월 환산액(4.345주 기준)을 계산합니다.',
+    example: '예시: 2027 최저·주 20시간 → 주휴 42,800원 / 월 111만 원',
+    href: '/weekly-holiday/',
+  },
 ];
 
 export default function HomePage() {
