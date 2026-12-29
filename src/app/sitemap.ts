@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '',
     '/salary-2027/',
     '/annual-leave/',
+    '/severance/',
     '/tax-dependent/',
     '/youth-2027/',
     '/about/',
