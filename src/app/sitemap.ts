@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tax-dependent/',
     '/pension-tax/',
     '/youth-2027/',
+    '/weekly-holiday/',
     '/about/',
     '/privacy/',
   ];
