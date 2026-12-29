@@ -18,6 +18,7 @@ const CATEGORIES: NavCategory[] = [
       { href: '/salary-2027/', label: '2027 월급 실수령액 계산기', desc: '4대보험·간이세액표·세전 역산' },
       { href: '/annual-leave/', label: '연차수당 간이 계산기', desc: '통상임금(209시간) 기준 계산' },
       { href: '/severance/', label: '퇴직금 계산기', desc: '평균임금·퇴직소득세·실수령액 계산' },
+      { href: '/weekly-holiday/', label: '주휴수당 계산기', desc: '2026·2027 최저임금·주급·월 환산액' },
     ],
   },
   {
