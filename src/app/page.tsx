@@ -63,6 +63,16 @@ const TOOLS = [
     example: '예시: 월 300만 원 · 3년 → 세전 881만 / 세후 871만 원',
     href: '/severance/',
   },
+  {
+    index: '06',
+    category: 'tax' as const,
+    tag: '연말정산 · 세액공제',
+    tagTone: 'emerald',
+    title: '연금저축·IRP 세액공제 계산기',
+    desc: '총급여 구간(16.5%·13.2%)과 연금저축·IRP·ISA 전환 납입액으로 예상 환급액, 결정세액 기준 최적 한도, 중도 해지 손실을 계산합니다.',
+    example: '예시: 연 900만 원 납입 → 최대 148만 5천 원 환급',
+    href: '/pension-tax/',
+  },
 ];
 
 export default function HomePage() {
