@@ -25,6 +25,7 @@ const CATEGORIES: NavCategory[] = [
     label: '세금·연말정산',
     items: [
       { href: '/tax-dependent/', label: '연말정산 부양가족 체크기', desc: '부모님 공제 가능 여부·절세액' },
+      { href: '/pension-tax/', label: '연금저축·IRP 세액공제', desc: '환급액·결정세액 맞춤 한도 계산' },
     ],
   },
   {
