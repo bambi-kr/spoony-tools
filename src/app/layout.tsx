@@ -4,12 +4,32 @@ import Footer from '@/components/Footer';
 import './globals.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://spoony-tools.econ-note.workers.dev'),
   title: {
-    default: 'spoony 경제도구 | 직장인·생활경제 간이 계산기',
+    default: 'spoony 경제도구 | 직장인·생활경제 무료 계산기',
     template: '%s | spoony 경제도구',
   },
   description:
-    '2027 월급 실수령액 계산기, 연차수당 간이 계산기, 연말정산 부양가족 공제 체크기, 2027 청년 지원금 계산기를 한곳에서 확인하세요.',
+    '2026~2027년 최신 요율과 법령 기준으로 월급 실수령액, 퇴직금, 연차수당, 주휴수당, 연금저축·IRP 세액공제, 부양가족 공제, 청년 지원금을 바로 계산합니다.',
+  openGraph: {
+    type: 'website',
+    locale: 'ko_KR',
+    siteName: 'spoony 경제도구',
+    description:
+      '2026~2027년 최신 요율과 법령 기준으로 월급 실수령액, 퇴직금, 연차수당, 주휴수당, 연금저축·IRP, 부양가족 공제, 청년 지원금을 바로 계산합니다.',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'spoony 경제도구 — 직장인·생활경제 무료 계산기',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: ['/og-image.png'],
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
